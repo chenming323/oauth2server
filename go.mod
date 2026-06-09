@@ -1,11 +1,11 @@
 module oauth2server
 
-go 1.17
+go 1.21
 
 require (
 	github.com/felixge/httpsnoop v1.0.3
 	github.com/getAlby/go-oauth2-gorm v0.5.2
-	github.com/go-oauth2/oauth2/v4 v4.5.1
+	github.com/go-oauth2/oauth2/v4 v4.5.4
 	github.com/golang-jwt/jwt v3.2.2+incompatible
 	github.com/jackc/pgx/v5 v5.3.1
 	github.com/joho/godotenv v1.4.0
@@ -31,6 +31,7 @@ require (
 	github.com/go-playground/locales v0.14.1 // indirect
 	github.com/go-playground/universal-translator v0.18.1 // indirect
 	github.com/go-sql-driver/mysql v1.6.0 // indirect
+	github.com/golang-jwt/jwt/v5 v5.3.0 // indirect
 	github.com/golang-sql/civil v0.0.0-20220223132316-b832511892a9 // indirect
 	github.com/golang-sql/sqlexp v0.1.0 // indirect
 	github.com/google/uuid v1.3.0 // indirect
