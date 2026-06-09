@@ -68,7 +68,7 @@ require (
 require (
 	github.com/getsentry/sentry-go v0.13.0
 	github.com/go-playground/validator v9.31.0+incompatible
-	github.com/gorilla/handlers v1.5.1
+	github.com/gorilla/handlers v1.5.2
 	github.com/gorilla/mux v1.8.0
 	github.com/labstack/gommon v0.3.1
 	github.com/stretchr/testify v1.8.4
